@@ -1,0 +1,23 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "learn how to create an npm package",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NataliaSerdakova/NodeJS.git"
+  },
+  "keywords": [
+    "task",
+    "2"
+  ],
+  "author": "Natalia Serdakova",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NataliaSerdakova/NodeJS/issues"
+  },
+  "homepage": "https://github.com/NataliaSerdakova/NodeJS#readme"
+}
